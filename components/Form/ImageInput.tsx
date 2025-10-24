@@ -1,0 +1,26 @@
+import React from 'react'
+import { Label } from '../ui/label'
+import { Input } from '../ui/input'
+
+const ImageInput = () => {
+
+    const name = "image"
+
+    return (
+        <div className='mb-2 flex flex-col gap-1'>
+            <Label className='capitalize'>
+                {name}
+            </Label>
+            <Input
+                id={name}
+                name={name}
+                type="file"
+                required
+                accept='image/*'
+            />
+
+        </div>
+    )
+}
+
+export default ImageInput
